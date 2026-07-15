@@ -1,0 +1,13 @@
+
+.productCardContainer {
+  display: grid;
+  /* Automatically wraps rows; columns will be at least 250px wide */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+.productContainer {
+  // padding: 60px 80px;
+  .mainTitle {
+    padding-bottom: 24px;
+  }
+}
